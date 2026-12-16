@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="197.691" height="289.55" viewBox="0 0 197.691 289.55">
+  <defs>
+    <clipPath id="clip-path">
+      <circle id="Ellipse_3" data-name="Ellipse 3" cx="44.072" cy="44.072" r="44.072" transform="translate(240.634 344.286)" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-2">
+      <circle id="Ellipse_4" data-name="Ellipse 4" cx="44.072" cy="44.072" r="44.072" transform="translate(350.182 142.879)" fill="none"/>
+    </clipPath>
+  </defs>
+  <g id="red_lines" transform="translate(-240.634 -142.879)">
+    <g id="Group_4" data-name="Group 4">
+      <g id="Group_3" data-name="Group 3" clip-path="url(#clip-path)">
+        <rect id="Rectangle_10" data-name="Rectangle 10" width="5.305" height="134.278" transform="translate(240.634 321.219)" fill="#ff0048"/>
+        <rect id="Rectangle_11" data-name="Rectangle 11" width="5.305" height="134.278" transform="translate(252.305 321.219)" fill="#ff0048"/>
+        <rect id="Rectangle_12" data-name="Rectangle 12" width="5.305" height="134.278" transform="translate(263.977 321.219)" fill="#ff0048"/>
+        <rect id="Rectangle_13" data-name="Rectangle 13" width="5.305" height="134.278" transform="translate(275.649 321.219)" fill="#ff0048"/>
+        <rect id="Rectangle_14" data-name="Rectangle 14" width="5.305" height="134.278" transform="translate(287.32 321.219)" fill="#ff0048"/>
+        <rect id="Rectangle_15" data-name="Rectangle 15" width="5.305" height="134.278" transform="translate(298.992 321.219)" fill="#ff0048"/>
+        <rect id="Rectangle_16" data-name="Rectangle 16" width="5.305" height="134.278" transform="translate(310.663 321.219)" fill="#ff0048"/>
+        <rect id="Rectangle_17" data-name="Rectangle 17" width="5.305" height="134.278" transform="translate(322.335 321.219)" fill="#ff0048"/>
+      </g>
+    </g>
+    <g id="Group_6" data-name="Group 6">
+      <g id="Group_5" data-name="Group 5" clip-path="url(#clip-path-2)">
+        <rect id="Rectangle_18" data-name="Rectangle 18" width="5.305" height="134.278" transform="translate(350.182 119.812)" fill="#ff0048"/>
+        <rect id="Rectangle_19" data-name="Rectangle 19" width="5.305" height="134.278" transform="translate(361.854 119.812)" fill="#ff0048"/>
+        <rect id="Rectangle_20" data-name="Rectangle 20" width="5.305" height="134.278" transform="translate(373.525 119.812)" fill="#ff0048"/>
+        <rect id="Rectangle_21" data-name="Rectangle 21" width="5.305" height="134.278" transform="translate(385.197 119.812)" fill="#ff0048"/>
+        <rect id="Rectangle_22" data-name="Rectangle 22" width="5.305" height="134.278" transform="translate(396.868 119.812)" fill="#ff0048"/>
+        <rect id="Rectangle_23" data-name="Rectangle 23" width="5.305" height="134.278" transform="translate(408.54 119.812)" fill="#ff0048"/>
+        <rect id="Rectangle_24" data-name="Rectangle 24" width="5.305" height="134.278" transform="translate(420.211 119.812)" fill="#ff0048"/>
+        <rect id="Rectangle_25" data-name="Rectangle 25" width="5.305" height="134.278" transform="translate(431.883 119.812)" fill="#ff0048"/>
+      </g>
+    </g>
+  </g>
+</svg>
